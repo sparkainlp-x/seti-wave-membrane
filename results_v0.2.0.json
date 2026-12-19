@@ -1,0 +1,252 @@
+{
+ "primary": {
+  "patterns_f014": {
+   "vertical_half": 0.583984375,
+   "horizontal_half": 0.5864619502314815,
+   "checker4": 0.3145978009259259,
+   "diagonal_stripes": 0.3202039930555556,
+   "rings": 0.33620876736111116,
+   "vertical_stripes4": 0.3576569733796296
+  },
+  "simple_mean": 0.5852231626157407,
+  "complex_mean": 0.3321668836805555,
+  "mean_f014": 0.4165189766589506,
+  "mean_f005": 0.10609869309413579,
+  "observer_diff": 0.0,
+  "observer_alone_event": 0.0,
+  "scattered": 0.3552155671296296,
+  "clustered": 0.11720558449074074,
+  "repair_weak": 0.3816189236111111,
+  "repair_random": 0.33687789351851855,
+  "shared": 0.6004955150462963,
+  "proxy": 0.14303023726851852,
+  "shared_order": 0.8012136171837474,
+  "proxy_order": 0.9237812262351288,
+  "against005": 0.2621166087962963,
+  "c015": 0.1105324074074074,
+  "knowing_off": 0.12698929398148148,
+  "wave_similar": 0.5401114004629629,
+  "wave_dissimilar": 0.454662181712963,
+  "wave_none": 0.15368200231481483,
+  "detection_auc": 1.0,
+  "shuffled_fp_rate": 0.0,
+  "single_eff": 0.0,
+  "champion": [
+   0.16750773856465048,
+   0,
+   "weak",
+   "shared",
+   true
+  ],
+  "champion_eff": 2.218621586720229,
+  "champion_cryst": 0.8716362847222222,
+  "evo_unique_fraction": 0.25,
+  "evo_history": [
+   {
+    "generation": 0,
+    "best": 2.320991279769233,
+    "mean": 0.315094202911749,
+    "unique_fraction": 1.0
+   },
+   {
+    "generation": 1,
+    "best": 2.201666123248839,
+    "mean": 0.8067326595662493,
+    "unique_fraction": 0.9166666666666666
+   },
+   {
+    "generation": 2,
+    "best": 2.255479429130585,
+    "mean": 1.4839671369842025,
+    "unique_fraction": 0.7083333333333334
+   },
+   {
+    "generation": 3,
+    "best": 2.1501925263184734,
+    "mean": 1.8177075120857964,
+    "unique_fraction": 0.5
+   },
+   {
+    "generation": 4,
+    "best": 2.2680682381420234,
+    "mean": 1.7437622482749233,
+    "unique_fraction": 0.4583333333333333
+   },
+   {
+    "generation": 5,
+    "best": 2.178243753463131,
+    "mean": 1.7590865769965471,
+    "unique_fraction": 0.3333333333333333
+   },
+   {
+    "generation": 6,
+    "best": 2.2490669048445655,
+    "mean": 1.905864737654196,
+    "unique_fraction": 0.25
+   },
+   {
+    "generation": 7,
+    "best": 2.2197012079303122,
+    "mean": 2.056634412694299,
+    "unique_fraction": 0.25
+   }
+  ],
+  "preserved_champion": [
+   0.13124735857829853,
+   0,
+   "weak",
+   "shared",
+   true
+  ],
+  "preserved_eff": 2.4047000703570194,
+  "preserved_cryst": 0.8156105324074074,
+  "preserved_unique_fraction": 1.0,
+  "triad_event": 1.0,
+  "triad_cryst": 0.8359194155092592,
+  "triad_latency": 13.072916666666666,
+  "plain_event": 0.71875,
+  "event_f0": 0.0,
+  "removal_final": 0.583984375,
+  "removal_post": 0.09557653356481481,
+  "removal_dip_rate": 1.0,
+  "removal_recovered_rate": 0.0,
+  "claims": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true,
+   "T5": true,
+   "T6": true,
+   "T7": true,
+   "T8": true,
+   "T9": true,
+   "T10": true
+  },
+  "pass": 10
+ },
+ "robustness": {
+  "patterns_f014": {
+   "vertical_half": 0.5862449363425926,
+   "horizontal_half": 0.5801504629629629,
+   "checker4": 0.3167136863425926,
+   "diagonal_stripes": 0.31976996527777773,
+   "rings": 0.34526909722222215,
+   "vertical_stripes4": 0.36329933449074076
+  },
+  "simple_mean": 0.5831976996527777,
+  "complex_mean": 0.3362630208333333,
+  "mean_f014": 0.4185745804398148,
+  "mean_f005": 0.10614390432098764,
+  "observer_diff": 0.0,
+  "observer_alone_event": 0.0,
+  "scattered": 0.3675853587962963,
+  "clustered": 0.11805555555555554,
+  "repair_weak": 0.39690031828703703,
+  "repair_random": 0.3558666087962963,
+  "shared": 0.60400390625,
+  "proxy": 0.14829282407407407,
+  "shared_order": 0.803993646368823,
+  "proxy_order": 0.9256969455963381,
+  "against005": 0.2692238136574074,
+  "c015": 0.1100441261574074,
+  "knowing_off": 0.1286349826388889,
+  "wave_similar": 0.544921875,
+  "wave_dissimilar": 0.45759186921296297,
+  "wave_none": 0.15272352430555555,
+  "detection_auc": 1.0,
+  "shuffled_fp_rate": 0.0,
+  "single_eff": 0.0,
+  "champion": [
+   0.14155708498721903,
+   1,
+   "weak",
+   "shared",
+   true
+  ],
+  "champion_eff": 2.190168956282199,
+  "champion_cryst": 0.841037326388889,
+  "evo_unique_fraction": 0.125,
+  "evo_history": [
+   {
+    "generation": 0,
+    "best": 1.2604641673865056,
+    "mean": 0.24215717284514718,
+    "unique_fraction": 1.0
+   },
+   {
+    "generation": 1,
+    "best": 1.8521926461008487,
+    "mean": 0.5617998458150011,
+    "unique_fraction": 0.8333333333333334
+   },
+   {
+    "generation": 2,
+    "best": 2.1890075558387365,
+    "mean": 1.2864225306716337,
+    "unique_fraction": 0.7916666666666666
+   },
+   {
+    "generation": 3,
+    "best": 2.1892818990805436,
+    "mean": 1.5348134044209694,
+    "unique_fraction": 0.7083333333333334
+   },
+   {
+    "generation": 4,
+    "best": 2.124545068731388,
+    "mean": 1.9488108151372148,
+    "unique_fraction": 0.4166666666666667
+   },
+   {
+    "generation": 5,
+    "best": 2.1876106916680147,
+    "mean": 1.931049029922004,
+    "unique_fraction": 0.2916666666666667
+   },
+   {
+    "generation": 6,
+    "best": 2.194582277967358,
+    "mean": 1.9517170058866842,
+    "unique_fraction": 0.2916666666666667
+   },
+   {
+    "generation": 7,
+    "best": 2.221378486383588,
+    "mean": 2.0755255306923552,
+    "unique_fraction": 0.2916666666666667
+   }
+  ],
+  "preserved_champion": [
+   0.12935942667339667,
+   0,
+   "weak",
+   "shared",
+   true
+  ],
+  "preserved_eff": 2.3582917932666905,
+  "preserved_cryst": 0.8050672743055557,
+  "preserved_unique_fraction": 1.0,
+  "triad_event": 1.0,
+  "triad_cryst": 0.8356662326388888,
+  "triad_latency": 13.0625,
+  "plain_event": 0.7604166666666666,
+  "event_f0": 0.0,
+  "removal_final": 0.5862449363425926,
+  "removal_post": 0.10136357060185185,
+  "removal_dip_rate": 1.0,
+  "removal_recovered_rate": 0.0,
+  "claims": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true,
+   "T5": true,
+   "T6": true,
+   "T7": true,
+   "T8": true,
+   "T9": true,
+   "T10": true
+  },
+  "pass": 10
+ }
+}
